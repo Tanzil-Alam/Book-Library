@@ -1,5 +1,5 @@
 # Book-Library
-Here is a detail Below.
+Here is some details below..
 # Overview
 This project is made like a e-book. This is a Digital Library. I made the project in pure html and css.I tried to make it beautiful and user friendly. This is looking beautiful. This is so easy to use. Currently i have made in color of rgba(249, 242, 162, 0.678);, it was looking the best. I have added 2 books currently, what I found in internet. for making the books easy to read, I have defined the lines with br tag. Everything is self made, No AI use. 
 
@@ -17,3 +17,8 @@ Link: http://tanzil-alam.github.io/Book-Library/
 # Images
 
 Here is some images of the project..
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3c6e58e3-671d-4c75-9188-9600cb8dd818" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/467f3c35-f809-4ed2-b768-6d3f89d3e7fa" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ab2177bb-19a2-4627-8a7e-3ae6907c0b85" />
+
