@@ -9,23 +9,23 @@
 /* Body Styling */
 /* Body Styling */
 body {
-    background-color: #002f80be;
+    background-color: #006d80cc;
     height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #dde4ee;
+    color: #dde4eedd;
     position: fixed;
 }
 
 /* App Container */
 .app {
-    background: rgba(0, 0, 0, 0.7);
+    background: rgba(92, 44, 44, 0.7);
     width: 90%;
     max-width: 600px;
     border-radius: 10px;
     padding: 30px;
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 8px 16px rgba(40, 57, 92, 0.2);
 }
 
 /* Heading */
@@ -46,13 +46,13 @@ body {
 .quiz h2 {
     font-size: 20px;
     font-weight: 600;
-    color: #0d00ff;
+    color: #1e1a65d9;
     margin-bottom: 15px;
 }
 
 /* Button Styles */
 .btn {
-    background: rgba(0, 0, 0, 0.6);
+    background: rgba(104, 17, 17, 0.6);
     color: #eaeeec;
     font-size: 18px;
     font-weight: 500;
@@ -98,18 +98,18 @@ body {
 
 /* Feedback Classes */
 .correct {
-    background: #07f06c;
+    background: #14743d;
     color: #003080;
 }
 
 .incorrect {
-    background: #ff9393;
+    background: #5f0d0d;
     color: #003080;
 }
 
 /* Timer */
 #timer {
-    color: #dde4ee;
+    color: #08336f;
     font-size: 18px;
     margin-top: 10px;
     text-align: right;
