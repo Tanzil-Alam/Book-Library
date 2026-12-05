@@ -209,14 +209,224 @@ const questions = [
             },
         ],
     },
+    {
+        question: "What does Law 6 ('Court attention at all costs') advise?",
+        answers: [
+            {
+                text: "Stand out and stay conspicuous rather than blending in and being forgotten",
+                correct: true,
+            },
+            {
+                text: "Avoid all public visibility until your work is completely finished",
+                correct: false,
+            },
+            {
+                text: "Never allow criticism or controversy anywhere near your name",
+                correct: false,
+            },
+            {
+                text: "Blend silently into the background so no one notices your presence",
+                correct: false,
+            },
+        ],
+    },
+    {
+        question: "What is the main rule of Law 7 ('Get others to do the work for you, but always take the credit')?",
+        answers: [
+            {
+                text: "Use others' skills and legwork while securing the credit and recognition for your own position",
+                correct: true,
+            },
+            {
+                text: "Do every single task yourself so you never owe anyone anything",
+                correct: false,
+            },
+            {
+                text: "Give all credit to assistants so they stay motivated forever",
+                correct: false,
+            },
+            {
+                text: "Delegate tasks without ever checking or using the results",
+                correct: false,
+            },
+        ],
+    },
+    {
+        question: "According to Law 8 ('Make other people come to you—use bait if necessary'), why is this effective?",
+        answers: [
+            {
+                text: "Forcing others to react to you puts you in control rather than reacting to them",
+                correct: true,
+            },
+            {
+                text: "Waiting passively without any bait always makes rivals surrender",
+                correct: false,
+            },
+            {
+                text: "Chasing every opportunity directly gives you maximum leverage",
+                correct: false,
+            },
+            {
+                text: "Avoiding all contact keeps allies loyal without effort",
+                correct: false,
+            },
+        ],
+    },
+    {
+        question: "Why does Law 9 say: 'Win through your actions, never through argument'?",
+        answers: [
+            {
+                text: "Arguments breed resentment and rarely change minds, whereas visible results compel agreement",
+                correct: true,
+            },
+            {
+                text: "Winning a public debate is the fastest way to earn lifelong loyalty",
+                correct: false,
+            },
+            {
+                text: "Demonstrating results only works after you win the argument first",
+                correct: false,
+            },
+            {
+                text: "Silence is always better than taking any concrete action",
+                correct: false,
+            },
+        ],
+    },
+    {
+        question: "What does Law 10 ('Infection: avoid the unhappy and unlucky') warn against?",
+        answers: [
+            {
+                text: "Emotional states and misfortune can spread and pull you down if you stay entangled with them",
+                correct: true,
+            },
+            {
+                text: "Helping someone in trouble automatically transfers their wealth to you",
+                correct: false,
+            },
+            {
+                text: "Unlucky people always make the most reliable strategic partners",
+                correct: false,
+            },
+            {
+                text: "You should publicly criticize anyone experiencing bad luck",
+                correct: false,
+            },
+        ],
+    },
+    {
+        question: "How do you maintain independence according to Law 11 ('Learn to keep people dependent on you')?",
+        answers: [
+            {
+                text: "Remain needed and irreplaceable so others rely on your skill or role rather than being able to replace you",
+                correct: true,
+            },
+            {
+                text: "Teach everyone your exact methods immediately so they can operate alone",
+                correct: false,
+            },
+            {
+                text: "Refuse to ever become useful to anyone in your circle",
+                correct: false,
+            },
+            {
+                text: "Rely completely on others for your own survival and decisions",
+                correct: false,
+            },
+        ],
+    },
+    {
+        question: "What does Law 12 ('Use selective honesty and generosity to disarm your victim') recommend?",
+        answers: [
+            {
+                text: "A well-timed honest act or genuine gift lowers suspicion and disarms defenses",
+                correct: true,
+            },
+            {
+                text: "Being completely transparent at all times guarantees power",
+                correct: false,
+            },
+            {
+                text: "Generosity always makes suspicious people more guarded",
+                correct: false,
+            },
+            {
+                text: "Never give anything away under any circumstances",
+                correct: false,
+            },
+        ],
+    },
+    {
+        question: "When asking for help, what does Law 13 advise you to appeal to?",
+        answers: [
+            {
+                text: "People's self-interest, rather than their mercy or gratitude",
+                correct: true,
+            },
+            {
+                text: "Past favors you did for them in the hope of guilt",
+                correct: false,
+            },
+            {
+                text: "Their pity and sense of moral obligation alone",
+                correct: false,
+            },
+            {
+                text: "Public shame in front of a large group",
+                correct: false,
+            },
+        ],
+    },
+    {
+        question: "What is the main idea behind Law 14 ('Pose as a friend, work as a spy')?",
+        answers: [
+            {
+                text: "Gather information on rivals and situations while appearing friendly and approachable",
+                correct: true,
+            },
+            {
+                text: "Act openly hostile so rivals reveal their plans out of anger",
+                correct: false,
+            },
+            {
+                text: "Avoid social gatherings because no useful information appears there",
+                correct: false,
+            },
+            {
+                text: "Share all of your own plans first to build trust",
+                correct: false,
+            },
+        ],
+    },
+    {
+        question: "Why does Law 15 state: 'Crush your enemy totally'?",
+        answers: [
+            {
+                text: "Leaving an enemy with room to recover allows resentment and counterattacks to grow later",
+                correct: true,
+            },
+            {
+                text: "Partial compromise always ends rivalries permanently",
+                correct: false,
+            },
+            {
+                text: "You should keep weakened rivals close as daily advisors",
+                correct: false,
+            },
+            {
+                text: "Avoiding a decisive finish saves energy with no downside",
+                correct: false,
+            },
+        ],
+    },
 ];
+
 const questionElement = document.getElementById("question");
 const answerButton = document.getElementById("answer-button");
 const nextButton = document.getElementById("next-btn");
 
 let currentQuestionIndex = 0;
 let score = 0;
-
 
 let timerElement = document.getElementById("timer");
 let timeLeft = 10; // Set the time limit for each question
@@ -250,7 +460,6 @@ function handleTimeout() {
     nextButton.style.display = "block"; // Show the Next button
 }
 
-
 function startQuiz() {
     currentQuestionIndex = 0;
     score = 0;
@@ -258,7 +467,6 @@ function startQuiz() {
     nextButton.innerHTML = "Next";
     showQuestion();
 }
-
 
 function showQuestion() {
     resetSate();
@@ -282,12 +490,14 @@ function showQuestion() {
 
     startTimer(); // Start the timer for the current question
 }
+
 function resetSate() {
     nextButton.style.display = "none";
     while (answerButton.firstChild) {
         answerButton.removeChild(answerButton.firstChild);
     }
 }
+
 function selectAnswer(e) {
     const selectedBtn = e.target;
     const isCorrect = selectedBtn.dataset.correct === "true";
@@ -323,6 +533,7 @@ function handleNextButton() {
         showScore();
     }
 }
+
 nextButton.addEventListener("click", () => {
     if (currentQuestionIndex < questions.length) {
         handleNextButton();
