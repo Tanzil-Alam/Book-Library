@@ -105,106 +105,106 @@ const questions = [
         ],
     },
     {
-        question: "What does Law 6 ('Court attention at all costs') emphasize?",
+        question: "What does Stratagem 6 ('Make a sound in the east, then strike in the west') emphasize?",
         answers: [
             {
-                text: "Being noticed is critical; stand out through mystery, boldness, or contrast rather than blending in",
+                text: "Creating a clear feint or distraction to misdirect the opponent before attacking where they least expect",
                 correct: true,
             },
             {
-                text: "Stay completely invisible in every social setting",
+                text: "Announcing your exact attack route in advance to show strength",
                 correct: false,
             },
             {
-                text: "Copy the exact behavior of everyone around you",
+                text: "Splitting your entire force equally across every front at once",
                 correct: false,
             },
             {
-                text: "Avoid public appearances at all times",
+                text: "Avoiding surprise entirely and relying only on brute force",
                 correct: false,
             },
         ],
     },
     {
-        question: "What is the core principle of Law 7 ('Get others to do the work for you, but always take the credit')?",
+        question: "What is the core principle of Stratagem 7 ('Create something from nothing')?",
         answers: [
             {
-                text: "Use others' skill and effort while keeping your own name tied to the final achievement",
+                text: "Using illusion, repeated feints, or fabricated impressions to make an opponent react to what is not real",
                 correct: true,
             },
             {
-                text: "Do every task yourself so nobody knows your methods",
+                text: "Building every resource from scratch without using deception",
                 correct: false,
             },
             {
-                text: "Give all credit to subordinates to build loyalty",
+                text: "Ignoring false signals and assuming every threat is genuine",
                 correct: false,
             },
             {
-                text: "Refuse help from anyone with specialized skills",
+                text: "Retreating immediately whenever you lack material supplies",
                 correct: false,
             },
         ],
     },
     {
-        question: "Law 8 advises: 'Make other people come to you—use bait if necessary.' Why is this effective?",
+        question: "Stratagem 8 advises: 'Openly repair the gallery roads, but sneak through the passage of Chencang.' Why is this effective?",
         answers: [
             {
-                text: "When you force others to act first, you control the timing and keep them on the defensive",
+                text: "An obvious, visible maneuver occupies the enemy's attention while a concealed route delivers the real surprise",
                 correct: true,
             },
             {
-                text: "Chasing others shows high energy and generosity",
+                text: "Publicly repairing roads forces the enemy to negotiate a truce",
                 correct: false,
             },
             {
-                text: "Waiting passively guarantees others will surrender",
+                text: "Secret paths only work after you abandon all visible movement",
                 correct: false,
             },
             {
-                text: "Baiting people eliminates all competition permanently",
+                text: "It guarantees your supplies arrive faster along the main road",
                 correct: false,
             },
         ],
     },
     {
-        question: "What does Law 9 ('Win through your actions, never through argument') warn against?",
+        question: "What does Stratagem 9 ('Watch the fires burning across the river') advise?",
         answers: [
             {
-                text: "Arguments rarely change minds and breed resentment; demonstration proves your point cleanly",
+                text: "Hold back while rivals exhaust or weaken each other, then act decisively when they are depleted",
                 correct: true,
             },
             {
-                text: "Debating publicly is the fastest way to win loyalty",
+                text: "Rush immediately into any conflict to prove bravery",
                 correct: false,
             },
             {
-                text: "Explaining logic in detail always convinces stubborn rivals",
+                text: "Rescue every rival immediately so they owe you a favor",
                 correct: false,
             },
             {
-                text: "Actions matter less than winning a verbal debate",
+                text: "Never enter a dispute even after all opponents are spent",
                 correct: false,
             },
         ],
     },
     {
-        question: "What does Law 10 ('Infection: avoid the unhappy and unlucky') caution about?",
+        question: "What does Stratagem 10 ('Hide a knife behind a smile') warn about?",
         answers: [
             {
-                text: "Emotional states and bad fortune can rub off on you through close association",
+                text: "An opponent may mask hostile intent behind warmth, charm, or friendliness until they gain your trust",
                 correct: true,
             },
             {
-                text: "Helping unhappy people always increases your social standing",
+                text: "Smiling openly makes it impossible to conceal any plan",
                 correct: false,
             },
             {
-                text: "Luck has no relationship to the people you keep around you",
+                text: "Friendly behavior always signals genuine goodwill and safety",
                 correct: false,
             },
             {
-                text: "You should surround yourself with people in crisis to look strong",
+                text: "You should act hostile upfront so others never trust you",
                 correct: false,
             },
         ],
